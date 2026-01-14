@@ -104,7 +104,7 @@ export function Header() {
         <div className="flex justify-between items-center h-20">
           <div className="flex items-center gap-2">
             <Link href="/" className="flex items-center">
-              <Logo className="h-[44px] sm:h-[52px]" />
+              <Logo className="h-[64px] sm:h-[74px]" />
               <span className="sr-only">Moss Removal Roofing</span>
             </Link>
           </div>
